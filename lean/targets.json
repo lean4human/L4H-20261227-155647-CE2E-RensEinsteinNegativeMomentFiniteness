@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-155647-CE2E-RensEinsteinNegativeMomentFiniteness",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ef2d70ecb144e53bbbdd4e1efadd5fd4e7d2d595a6c0f6c1b4dab442397b38de",
+      "source": {
+        "revision": "0c2d4813ce03296b453f096871f1a6b6076ee3a0",
+        "path": "README.md",
+        "sha256": "5a19cfb9e59d68cefd7e82b664fba39b93fb831858e2c7e23d0d9a8516d6080b",
+        "authors": [
+          "Davis Rens"
+        ],
+        "locator": "Section 8 item iv, page 19, moments between negative one and zero",
+        "prior_credit": "Rens explicitly leaves the negative-order range open in the discussion after Theorem 8 and in Section 8(iv)."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each real $-1<\\nu<0$, is the set of values $h(v)/v^{\\nu+1}$ over $v>0$ bounded above? This is finiteness of the negative-order constant $H_\\nu$.",
+          "title": "Finiteness of negative moments in the Einstein model",
+          "value": "This fixes the quantifier, normalization and interpretation of the selected source question."
+        },
+        "zh": {
+          "statement": "对每个实数 $-1<\\nu<0$，$v>0$ 时的 $h(v)/v^{\\nu+1}$ 是否有统一上界？这就是负阶常数 $H_\\nu$ 的有限性。",
+          "title": "爱因斯坦模型负阶矩的有限性",
+          "value": "固定原文问题的量词、归一化与解释。"
+        }
+      }
+    }
+  }
 }
