@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "ef2d70ecb144e53bbbdd4e1efadd5fd4e7d2d595a6c0f6c1b4dab442397b38de",
-      "source": {
-        "revision": "0c2d4813ce03296b453f096871f1a6b6076ee3a0",
-        "path": "README.md",
-        "sha256": "5a19cfb9e59d68cefd7e82b664fba39b93fb831858e2c7e23d0d9a8516d6080b",
-        "authors": [
-          "Davis Rens"
-        ],
-        "locator": "Section 8 item iv, page 19, moments between negative one and zero",
-        "prior_credit": "Rens explicitly leaves the negative-order range open in the discussion after Theorem 8 and in Section 8(iv)."
-      },
       "reading": {
         "en": {
           "statement": "For each real $-1<\\nu<0$, is the set of values $h(v)/v^{\\nu+1}$ over $v>0$ bounded above? This is finiteness of the negative-order constant $H_\\nu$.",
@@ -35,7 +23,43 @@
           "title": "爱因斯坦模型负阶矩的有限性",
           "value": "固定原文问题的量词、归一化与解释。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The endpoints zero and infinity are limiting cases, and the spectral comparison is only at positive ratios.",
+        "correspondence": {
+          "conclusion": "The range of orders strictly between minus one and zero depends on controlling the growth of the largest eigenvalue at large ratios.",
+          "correspondence": "This fixes the quantifier, normalization and interpretation of the selected source question.",
+          "definitions": "The paper defines the Einstein top spectral value by a self-adjoint pairing operator with diagonal renormalization. The Lean file takes a supremum over finite-support Rayleigh values.",
+          "hypotheses": "All spectral ratios are strictly positive.",
+          "reviewer": "site-review-nGaLtwcX7myyK0RbIBnZJWSQU1eH_WeFqsKQcyxgwyM",
+          "scope": "The exact infinite attractive operator of the source.",
+          "source_statement": "The range of orders strictly between minus one and zero depends on controlling the growth of the largest eigenvalue at large ratios."
+        },
+        "dependencies": "The source proves operator boundedness and the Rayleigh characterization. Finite support is dense in the unit sphere.",
+        "domains": "Positive real ratios in the isotropic Einstein model and the real moment order in the stated range.",
+        "evidence": {
+          "audit_sha256": "e3b657d3b8726a28d7bbe672e0b49ee061991f45caab1c6c68e1875f421e1da7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c7811f3f5871de349df8ed8babded6897c8c66d6c188e39a048563e07a759201"
+        },
+        "nonvacuity": "The first Matsubara frequency gives a positive single-coordinate test vector at every positive ratio.",
+        "preparer": "site-publication-0c2d4813ce03296b453f096871f1a6b6076ee3a0",
+        "reviewer": "site-review-nGaLtwcX7myyK0RbIBnZJWSQU1eH_WeFqsKQcyxgwyM",
+        "source_sha256": "5a19cfb9e59d68cefd7e82b664fba39b93fb831858e2c7e23d0d9a8516d6080b",
+        "target_digest": "ef2d70ecb144e53bbbdd4e1efadd5fd4e7d2d595a6c0f6c1b4dab442397b38de"
+      },
+      "source": {
+        "authors": [
+          "Davis Rens"
+        ],
+        "locator": "Section 8 item iv, page 19, moments between negative one and zero",
+        "path": "README.md",
+        "prior_credit": "Rens explicitly leaves the negative-order range open in the discussion after Theorem 8 and in Section 8(iv).",
+        "revision": "0c2d4813ce03296b453f096871f1a6b6076ee3a0",
+        "sha256": "5a19cfb9e59d68cefd7e82b664fba39b93fb831858e2c7e23d0d9a8516d6080b"
+      },
+      "state": "ready",
+      "target_digest": "ef2d70ecb144e53bbbdd4e1efadd5fd4e7d2d595a6c0f6c1b4dab442397b38de"
     }
   }
 }
