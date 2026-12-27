@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The orders minus one and zero are excluded. At positive v the exponent one plus the order is between zero and one. In particular no expression divides by a power of zero.",
+      "clause": "exact-scope",
+      "conclusion": "BddAbove of the range expresses existence of a finite real bound for the exact the top eigenvalue divided by the ratio raised to one plus the order, without any requirement to attain or compute a sharp value.",
+      "definitions": "For each weight equal to twice its index plus one, substituting each spectral coordinate expressed as the square root of its weight times the corresponding variational coordinate into equation (7) gives the weighted norm, the two pairing summands, and the subtraction of twice the squared variational coordinate times the transfer sum from 1 through i. The equality case of the Kronecker factor removes the zero-transfer term.",
+      "dependencies": "Lemma 2(d) identifies the operator top with the supremum of its finite compressions. Its density proof justifies ranging over every finite size and every normalized vector, with no fixed cutoff.",
+      "hypotheses": "The model is the linearized isotropic Einstein case with zero Coulomb pseudopotential. The ratios in the target are positive reals, so the quotients are defined and the Einstein kernel is positive and summable.",
+      "nonvacuity": "The interval contains the order minus one half and the ratio domain contains unit ratio. The upper bound must hold over the entire half-line, including arbitrary large ratios.",
+      "quantifiers": "For each real order nu in the strict interval from minus one to zero, boundedness of the range over all positive real v is required. The bound can depend on nu.",
+      "scope_and_credit": "The definitions and the unresolved certification are attributed to Davis Rens in the fixed v1. Equation (7) credits the operator model to Kiessling, Altshuler, and Yuzbashyan. The source has no certified solution.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c7811f3f5871de349df8ed8babded6897c8c66d6c188e39a048563e07a759201",
+  "repository": "lean4human/L4H-20261227-155647-CE2E-RensEinsteinNegativeMomentFiniteness",
+  "reviewer_operation": "site-review-nGaLtwcX7myyK0RbIBnZJWSQU1eH_WeFqsKQcyxgwyM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Section 8(iv) on page 19 explicitly leaves the moments of order between minus one and zero open. The discussion after Theorem 8 on page 10 names the missing growth estimate. The Lean positive-ratio subtype preserves the full domain. Lemma 2(d) identifies the operator top with the supremum of its finite compressions. Its density proof justifies ranging over every finite size and every normalized vector, with no fixed cutoff.",
+  "source_digest": "5a19cfb9e59d68cefd7e82b664fba39b93fb831858e2c7e23d0d9a8516d6080b",
+  "target_id": "proposition"
+}
